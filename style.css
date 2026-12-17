@@ -31,7 +31,7 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
 /* ヘッダー */
 .header { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; background: var(--navy); }
 .header__logo { font-family: var(--mincho); font-weight: 700; font-size: 17px; line-height: 1.3; letter-spacing: .08em; color: var(--white); }
-.header__btn { padding: 6px 14px; border-radius: 999px; background: var(--gold); color: var(--navy); font-weight: 700; font-size: 13px; line-height: 1.4; }
+.header__btn { padding: 8px 20px; border-radius: 999px; background: var(--gold); color: var(--navy); font-weight: 700; font-size: 14px; line-height: 1.4; letter-spacing: .04em; }
 
 /* ファーストビュー */
 .fv { position: relative; height: 520px; background: url("images/rotenburo.jpg") center / cover no-repeat; display: flex; align-items: flex-end; }
@@ -148,7 +148,7 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
 @media (min-width: 768px) {
   .header { padding: 18px 40px; }
   .header__logo { font-size: 20px; }
-  .header__btn { padding: 8px 22px; font-size: 14px; }
+  .header__btn { padding: 11px 32px; font-size: 16px; }
   .fv { height: 640px; background-position: center 60%; }
   .fv__text { width: 100%; max-width: 1000px; margin: 0 auto; padding: 0 40px 56px; }
   .fv__title { font-size: 52px; }
